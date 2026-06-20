@@ -1,9 +1,7 @@
 🎓 Edusity — University Website
 A modern, responsive university website built with React and Vite, featuring smooth navigation, a campus gallery, student testimonials, and a contact form.
-
 🌐 Live Preview
 https://github.com/Pranesh-Dasnur/University-Website
-
 #Screenshot:
 <img src="./screenshots/home-page.png" alt="Home Page" width="700">
 <img src="./screenshots/program-page.png" alt="Praogram Page" width="700">
