@@ -1,16 +1,72 @@
-# React + Vite
+🎓 Edusity — University Website
+A modern, responsive university website built with React and Vite, featuring smooth navigation, a campus gallery, student testimonials, and a contact form.
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+🌐 Live Preview
+https://github.com/Pranesh-Dasnur/University-Website
 
-Currently, two official plugins are available:
+#Screenshot:
+<img src="./screenshots/home-page.png" alt="Home Page" width="700">
+<img src="./screenshots/program-page.png" alt="Praogram Page" width="700">
+<img src="./screenshots/about-page.png" alt="About Page" width="700">
+<img src="./screenshots/campus-page.png" alt="Campus Page" width="700">
+<img src="./screenshots/testimonial-page.png" alt="Testimonial Page" width="700">
+<img src="./screenshots/contact-page.png" alt="Contact Page" width="700">
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+✨ Features
+Hero Section — Full-screen landing with a call-to-action Explore more button
+Programs Section — Showcases available academic programs with imagery
+About Section — University overview with an embedded video preview
+Campus Gallery — Photo grid highlighting campus life and graduation moments
+Testimonials Slider — Student reviews with left/right navigation arrows
+Contact Form — Get in touch form with name, phone, and message fields alongside contact details
+🚀 Tech Stack
+Technology	Purpose
+React 19	UI component library
+Vite 8	Build tool & dev server
+JavaScript (ES Modules)	Core language
+CSS	Styling & layout
+ESLint	Code quality & linting
+📁 Project Structure
+University-Website/ src/ # React source files (components, pages, assets) index.html # App entry point vite.config.js # Vite configuration eslint.config.js # ESLint configuration package.json # Project metadata & dependencies .gitignore
 
-## React Compiler
+⚙️ Getting Started
+Prerequisites
+Node.js v18 or higher
+npm (comes with Node.js)
+Installation
+1. Clone the repository
+git clone https://github.com/Pranesh-Dasnur/University-Website.git
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+2. Navigate into the project directory
+cd University-Website
 
-## Expanding the ESLint configuration
+3. Install dependencies
+npm install
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Running the Development Server
+npm run dev The app will be available at http://localhost:5173 by default.
+
+Building for Production
+npm run build The optimized output will be in the dist/ folder.
+
+Preview the Production Build
+npm run preview
+
+📜 Available Scripts
+| Script | Description | | npm run dev | Start the local development server with HMR | | npm run build | Build the app for production | | npm run preview | Preview the production build locally | | npm run lint | Run ESLint to check for code issues |
+
+🤝 Contributing
+Contributions are welcome! To get started:
+
+Fork the repository
+Create a new branch (git checkout -b feature/your-feature)
+Commit your changes (git commit -m 'Add your feature')
+Push to the branch (git push origin feature/your-feature)
+Open a Pull Request
+👤 Author
+:- Pranesh Dasnur Pranesh Dasnur
+
+GitHub: @Pranesh-Dasnur
+Email: praneshdasnur18@gmail.com
+📄 License
+This project is open source and available under the MIT License.
